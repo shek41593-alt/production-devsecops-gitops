@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: task-api
-          image: abhishekkdockerdevops/task-api:34
+          image: abhishekdockerdevops/task-api:34
           ports:
             - containerPort: 8080
           resources:
